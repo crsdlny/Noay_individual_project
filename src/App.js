@@ -2,6 +2,10 @@ import logo from './logo.svg';
 import './App.css';
 import Button from './components/Button';
 import card from './components/ui/card';
+
+import Form from "./components/Form";
+import Counter from "./components/ui/Counter";
+import List from "./components/ui/List";
 function App() {
   return (
    /* <div className="App">
@@ -36,7 +40,7 @@ function App() {
       <button>Click Me</button>
 
       <Form />
-      <Card name="Brian J" description="BSIT student" />
+      <Card name="CRIS N" description="BSIT student" />
       <Counter />
       <List />
     </div>
