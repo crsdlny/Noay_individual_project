@@ -1,9 +1,10 @@
 import logo from './logo.svg';
 import './App.css';
-
+import Button from './components/Button';
+import card from './components/ui/card';
 function App() {
   return (
-    <div className="App">
+   /* <div className="App">
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
         <p>
@@ -18,7 +19,34 @@ function App() {
           Learn React
         </a>
       </header>
+    </div>*/
+
+   /* <>
+    <h1>
+      Hello React
+    </h1>
+    <Button/>
+    </>*/
+
+    <>
+
+  return (
+    <div>
+      <h1>Hello React</h1>
+      <button>Click Me</button>
+
+      <Form />
+      <Card name="Brian J" description="BSIT student" />
+      <Counter />
+      <List />
     </div>
+  );
+
+
+export default App;
+
+    </>
+
   );
 }
 
